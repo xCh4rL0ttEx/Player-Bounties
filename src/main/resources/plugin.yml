@@ -1,0 +1,42 @@
+name: PlayerBounties
+prefix: Bounties
+version: "${version}"
+main: info.xcharlottex.playerbounties.PlayerBounties
+api-version: "26.3"
+author: xCh4rL0ttEx
+website: https://xcharlottex.info
+description: Put bounties on players and claim them by killing them
+depend: [Vault]
+libraries:
+  - org.jetbrains.kotlin:kotlin-stdlib:${kotlin}
+commands:
+  bounty:
+    description: Open the bounty board, or place and check bounties
+    usage: |
+      /bounty
+      /bounty set <player> <amount>
+      /bounty check [player]
+      /bounty top
+      /bounty remove <player>
+      /bounty reload
+    aliases: [bounties]
+    permission: bounties.use
+permissions:
+  bounties.use:
+    description: Open the board and check bounties
+    default: true
+  bounties.set:
+    description: Put bounties on players
+    default: true
+  bounties.claim:
+    description: Get paid for killing a wanted player
+    default: true
+  bounties.exempt:
+    description: Nobody can put a bounty on you
+    default: false
+  bounties.nocooldown:
+    description: Skip the wait between placing bounties
+    default: op
+  bounties.admin:
+    description: Use /bounty remove and /bounty reload
+    default: op

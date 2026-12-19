@@ -1,0 +1,62 @@
+# Lowest amount for one bounty
+min-amount: 100
+
+# Highest amount for one bounty, 0 for no limit
+max-amount: 0
+
+# Seconds a player waits between placing bounties
+cooldown-seconds: 60
+
+# Let players put a bounty on someone who is offline
+allow-offline-targets: true
+
+# No reward if the killer and the target are on the same connection (stops alts farming)
+block-same-ip: true
+
+# Give placers their money back when an admin removes a bounty
+refund-on-remove: true
+
+# Tell the whole server when a bounty is placed or claimed
+broadcast-placed: true
+broadcast-claimed: true
+
+# Played to the killer when they claim a bounty, leave blank for none
+claim-sound: "entity.player.levelup"
+
+# Remind players about the bounty on them when they join
+join-warning: true
+
+# Colours look like <gray>, <white>, <bold> or <#9ca3af>
+prefix: "<dark_gray>[</dark_gray><white>Bounties</white><dark_gray>]</dark_gray>"
+menu-title: "Bounty Board"
+
+# You can use: <player> <target> <placer> <killer> <amount> <total> <bounties> <seconds>
+messages:
+  placed: "<white><placer></white> put a <white><amount></white> bounty on <white><target></white>. Total: <white><total></white>"
+  placed-you: "You put a <white><amount></white> bounty on <white><target></white>."
+  placed-on-you: "<white><placer></white> put a <white><amount></white> bounty on you. Total: <white><total></white>"
+  claimed: "<white><killer></white> claimed the <white><amount></white> bounty on <white><target></white>."
+  claimed-you: "You got <white><amount></white> for killing <white><target></white>."
+  check: "<white><target></white> has a <white><total></white> bounty (<bounties>)."
+  check-none: "<white><target></white> has no bounty."
+  top-header: "Most wanted:"
+  top-line: "<dark_gray><place>.</dark_gray> <white><target></white> <total>"
+  top-none: "Nobody has a bounty yet."
+  join: "Watch your back. There's a <white><total></white> bounty on you."
+  removed: "Removed the bounty on <white><target></white>. Refunded <white><amount></white>."
+  too-low: "The lowest bounty is <white><amount></white>."
+  too-high: "The highest bounty is <white><amount></white>."
+  not-enough: "You don't have <white><amount></white>."
+  payment-failed: "That payment didn't go through."
+  cooldown: "Wait <white><seconds>s</white> before placing another bounty."
+  self: "You can't put a bounty on yourself."
+  exempt: "You can't put a bounty on <white><target></white>."
+  no-player: "No player found called <white><target></white>."
+  offline: "<white><target></white> needs to be online."
+  bad-amount: "That's not a valid amount. Try 500, 2.5k or 1m."
+  no-economy: "Bounties need Vault and an economy plugin."
+  same-ip: "No reward. You and <white><target></white> are on the same connection."
+  own-bounty: "No reward. You can't claim bounties you placed yourself."
+  no-permission: "You can't use that."
+  players-only: "Only players can do that."
+  reloaded: "Config reloaded."
