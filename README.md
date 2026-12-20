@@ -41,7 +41,7 @@ Bounties are saved, so they're still there after a restart. Wanted players get a
 
 ## Installing
 
-You need a [Paper](https://papermc.io) 26.3 server with Java 25, plus [Vault](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin such as EssentialsX.
+You need a [Paper](https://papermc.io) 26.3 server with Java 25, plus [Vault](https://www.spigotmc.org/resources/vault.34315/) and an economy plugin. [Player Economy](https://github.com/xCh4rL0ttEx/Player-Economy) is made to go with it, but any Vault economy works.
 
 1. Download the `.jar` from [Releases](https://github.com/xCh4rL0ttEx/Player-Bounties/releases)
 2. Put it in your server's `plugins` folder, next to Vault and your economy plugin
